@@ -1,0 +1,15 @@
+Comment,Description,Designator,Footprint,LibRef,Quantity,Manufacturer,Manufacturer Part Number
+
+"3V","Description","B1","BATT_HLDR_LNX","BAT-HLD-001","1","",""
+"100nF","100nF","C1, C3","FP-C1206C-EB-MFG","CMP-03020-005759-1","2","KEMET","C1206C104K5RACAUTO"
+"10uF","CAP CER 10UF 16V X7R 1206","C2","FP-C1206C106J4RACAUTO-MFG","CMP-03020-034705-1","1","",""
+"6.8pF","No Description Available","C4, C5","CAP_CC1206_YAG","CC1206CRNPO9BN6R8","2","",""
+"5A","FUSE AUTO 5A 32VDC BLADE MINI","F1","FP-0297-MFG","CMP-08605-000073-1","1","Littelfuse Inc","0297005.WXNV"
+"DC Barrel Jack","DC Power Jack Connector WR-DC, Male, Right Angled, THT, 5 A, 24 V","J1","694108301002","CMP-1502-00190-4","1","",""
+"Arduino Nano","ARDUINO NANO ATMEGA328 EVAL BRD","MD1","FP-A000005-MFG","CMP-189986-000002-1","1","",""
+"1K","","R1","RESC3216X70X40LL20T20","CMP-2003-01670-1","1","KOA Speer",""
+"10K","CRGCQ1206 10KO 0.25W 5% ±100ppm/°C 200V","R2, R3, R4","FP-CRGCQ1206-IPC_C","CMP-03211-002305-1","3","TE Connectivity","CRGCQ1206J10K"
+"LM35DZ","SENSOR ANALOG 0C-100C TO92-3","U1","FP-LP0003A-MFG","CMP-04948-000072-1","1","",""
+"IBT-2","BTS7960 H-bridge module / IBT-2","U2","IBT2_MODULE","H-Bridge Module","1","",""
+"MCP7940NT-I/SN","Low-Cost I2C Real-Time Clock/Calendar with SRAM and Battery Switchover, 8-Pin SOIC, Industrial Temperature, Tape and Reel","U3","SOIC-SN8_M","CMP-0186-00194-1","1","",""
+"ABS25-32.768KHZ-6-T","Low Frequency Crystal, 32.768 KHz, 6 pF, +/- 20 ppm, -40 to 85 degC, 4-Pin SMD, RoHS, Tape and Reel","X1","ABRA-ABS25-4_V","CMP-2000-05036-1","1","Abracon",""
