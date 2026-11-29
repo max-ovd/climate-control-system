@@ -43,11 +43,11 @@ An MCP7940N real-time clock (RTC) provides timekeeping over I2C, enabling schedu
 
 ## System Architecture
 
-![System Architecture](images/system-architecture.svg)
+![System Architecture](Images/system-architecture.svg)
 
 ## Hardware Design
 
-![Schematic]("Project Outputs for ClimateControlSystem"/Schematic.png)
+![Schematic](Images/Schematic.png)
 
 The custom PCB integrates:
 
