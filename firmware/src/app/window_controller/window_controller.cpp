@@ -1,12 +1,13 @@
 #include "window_controller.h"
 
 #include "../../drivers/actuator/actuator_driver.h"
-#include "../../drivers/temp_sensor/temp_sensor_driver.h"
-//#include "../../drivers/rtc/rtc_driver.h"
+
 
 /* Initialize all peripherals */
 void windowController::begin() {
   actuatorInit();
+  sensor.begin();
+  rtc.begin();
 }
 
 /* Control Actuator State */
@@ -15,12 +16,33 @@ void windowController::update() {
 
   unsigned long currentTime = millis();
 
+  /* Every 15s --> read time */
+  if (currentTime - lastReadTempTime >= TIME_DELAY) {
+    auto [seconds, minutes, hours] = rtc.getTime();
+
+    /* MORNING ALARM */
+    if (minutes == MORNING_ALARM_MINUTE && hours == MORNING_ALARM_HOUR) {
+      actuatorClose(POWER_LEVEL);
+      setMinTemp(21);
+      setMaxTemp(23);
+      lastActuationTime = currentTime;
+    }
+
+    /* EVENING ALARM */
+    if (minutes == MORNING_ALARM_MINUTE && hours == MORNING_ALARM_HOUR) {
+      actuatorOpen(POWER_LEVEL);
+      setMinTemp(18.5);
+      setMaxTemp(22);
+      lastActuationTime = currentTime;
+    }
+  }
+
   /* Every minute --> read temp */
   if (currentTime - lastReadTempTime >= SENSOR_DELAY) {
     sensor.readTemp();
   }
 
-  /* Every ten minutes --> control actuator state */
+  /* Every thirty minutes --> control actuator state */
   if (currentTime - lastActuationTime >= ACTUATION_DELAY) {
     int temp = sensor.getTemp();
     
