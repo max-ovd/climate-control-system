@@ -28,9 +28,9 @@ An MCP7940N real-time clock (RTC) provides timekeeping over I2C, enabling schedu
 
 - Temperature acquisition through the Arduino ADC
 - 10-sample circular moving average filter
-- Hysteresis-based temperature control
-  - Above 23°C: Open window
-  - Below 21°C: Close window
+- Hysteresis-based custom temperature control
+  - Above upper limit: Open window
+  - Below lower limit: Close window
 - Non-blocking actuator timing using `millis()`
 - PWM motor control through the BTS7960
 
@@ -38,12 +38,8 @@ An MCP7940N real-time clock (RTC) provides timekeeping over I2C, enabling schedu
 
 - I2C communication with the MCP7940N RTC
 - Time-of-day-based window control
-- Scheduled window closure between 7:00 AM and 9:00 AM, overriding temperature-based control
+- Scheduled window closure at 8:00 AM and opening at 10:30 PM, overriding temperature-based control
 - Battery-backed timekeeping across power cycles
-
-## System Architecture
-
-![System Architecture](Images/system-architecture.svg)
 
 ## Hardware Design
 
@@ -65,18 +61,14 @@ TODO: Add photographs of prototype, PCB and oscilloscope measurements.
 
 ## Currently
 
-- Designing a custom PCB in Altium Designer
-- Integrating the MCP7940N RTC into hardware and firmware
-- Sourcing components and validating PCB footprints
+- Designing custom PCB in Altium Designer
 - Creating a 3D-printed window mount
-- Stress-testing multi-day continuous runtime of the integrated prototype
 
 ## Future Improvements
 
 - Manufacture, assemble and validate the custom PCB
 - Add wireless temperature monitoring
 - Replace the LM35DZ with sensors capable of measuring humidity and CO₂
-- Add configurable temperature thresholds and operating schedules
 
 ## Technologies
 
